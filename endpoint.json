@@ -1,10 +1,10 @@
 {
   "payload": {
-    "expires_at": "2026-12-07T00:26:45Z",
+    "expires_at": "2026-12-07T02:26:54Z",
     "service": "netwin",
-    "updated_at": "2026-12-06T21:26:45Z",
+    "updated_at": "2026-12-06T23:26:54Z",
     "url": "https://4ffc-2601-647-4d7c-8a10-74c7-6c23-3fdd-9a2.ngrok-free.app",
     "version": 1
   },
-  "signature": "Fi2iD8Tds/u0DV9tMYdewC2oCVwcWQVRDq3FL3fQzxiF0ZAl6KZiwCkxOlQHcpWAi+UoGU0CS3WQw2YHCKmtDA=="
+  "signature": "Q3M4EHLSrRthcgg2uO+5A16EXHq2GMpumvuSmolnlVW9DS8HJvlTH85U4YEY/N3stpBbKA8KiItookUETQqjAw=="
 }
